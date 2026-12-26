@@ -52,7 +52,7 @@ I'm building a practical foundation in cloud platforms, systems administration, 
 ## 🎓 Education
 
 - **M.S. in Information Technology** — University of Massachusetts Lowell (in progress)
-- **B.S. equivalent in Business Information Technology** — Murang'a University of Technology
+- **Bachelor of Business Information Technology (BBIT)** — Murang'a University of Technology
 
 ## 🤝 Connect with Me
 
