@@ -1,45 +1,65 @@
-# Hi 👋 I'm Kelvin Maina
+# Hi, I'm Kelvin Maina 👋
 
-### Front-End Developer | React & JavaScript Enthusiast
+**Aspiring Cloud Engineer | M.S. Information Technology Student | Future Cloud Architect**
 
-I am a front-end developer passionate about building modern, responsive, and user-centered web applications.
+I'm a graduate student at the University of Massachusetts Lowell with a bachelor's degree in Business Information Technology. My background in web development has evolved into a passion for cloud infrastructure, Linux systems, automation, and building secure, reliable, and scalable solutions.
 
-With a background in Business Information Technology and practical experience in JavaScript and React, I enjoy transforming ideas into functional and engaging digital experiences while continuously expanding my knowledge of modern web development technologies.
+My goal is to become a Cloud Engineer, gain hands-on experience operating real-world infrastructure, and grow into a Cloud Architect.
 
-🚀 Current Focus
+## ☁️ Technical Experience
 
-* Developing responsive web applications using React, JavaScript, and Tailwind CSS
-* Writing clean, maintainable, and scalable frontend code
-* Strengthening problem-solving and software development skills
-* Expanding knowledge in full-stack development and DevOps practices
+| Area | Technologies and concepts |
+| --- | --- |
+| Cloud computing | AWS, Microsoft Azure |
+| Linux & systems | Ubuntu, Amazon Linux 2023, Bash, users and permissions, processes, system monitoring |
+| AWS infrastructure | EC2, VPC, IAM, S3, DynamoDB, CloudFront, Route 53, Systems Manager, CloudWatch |
+| Azure infrastructure | Virtual Machines, Virtual Network, Load Balancer, Azure SQL Database, Azure Monitor, Backup |
+| Virtualization | Hyper-V, virtual machines, resource allocation, performance benchmarking |
+| Development | JavaScript, React, Node.js, Express, REST APIs, HTML, CSS, Tailwind CSS |
+| Developer tools | Git, GitHub, NGINX, VS Code |
 
-💻 Technical Skills
+## 🌱 What I'm Learning
 
-* Frontend: HTML, CSS, JavaScript, React, Tailwind CSS
-* Tools & Platforms: Git, GitHub, Vite, VS Code
-* APIs: REST APIs, Fetch API
-* Testing: Jest, React Testing Library
-* Currently Learning: Node.js, Express.js, MongoDB
+Alongside my graduate studies, I'm following a hands-on Cloud Engineering learning roadmap:
 
-📌 Featured Projects
+- **Linux administration** — strengthening system administration, permissions, troubleshooting, and monitoring.
+- **Docker and containers** — learning containerization and application deployment.
+- **DevOps and CI/CD** — building skills in automation, version control, and delivery pipelines.
+- **AWS cloud engineering** — deepening my understanding of infrastructure, networking, security, and reliability.
+- **Terraform and Infrastructure as Code** — progressing toward reproducible, automated infrastructure.
+- **Networking and cloud security** — developing a strong foundation in connectivity, access control, and secure architecture.
 
-* 🚀 React Tailwind Todo App
-  https://react-tailwind-todo-app.vercel.app/
+## 🚀 Featured Projects
 
-* 🛒 Shopping Cart Application
+### [Cloud Engineering Portfolio](https://github.com/Mankelvo/cloud-engineering-portfolio)
+An evolving collection of hands-on infrastructure projects, Linux labs, troubleshooting exercises, and technical documentation. My focus is on implementation, verification, security, and lessons learned.
 
-* 🌐 API-Driven React Applications
+### [254 Mass Connect — AWS Cloud Project](https://github.com/Mankelvo/254-mass-connect-aws)
+A community web application developed as part of my graduate cloud computing coursework. My course deployment involved AWS infrastructure, EC2, NGINX, IAM, CloudFront, DNS, monitoring, and managed storage and database services. The linked repository is a public application source and deployment-planning snapshot, not a currently verified live deployment.
 
-* 📱 Responsive User Interface Projects
+### [Mankelvo Market — Azure Cloud Project](https://github.com/Mankelvo/react-ecommerce-store)
+A React e-commerce application used as the foundation for a graduate cloud infrastructure project. My Azure implementation included virtual machines across availability zones, a virtual network, load balancing, Azure SQL Database, monitoring, and backup.
 
-🌱 Currently Exploring
+### [Virtual Systems Benchmark Project](https://github.com/Mankelvo/virtual-systems-benchmark-project)
+A virtualization coursework project exploring virtual machine resources, web server performance, and benchmarking using Hyper-V, Ubuntu, NGINX, and ApacheBench.
 
-* Advanced React patterns and best practices
-* State management with Context API and useReducer
-* Testing workflows and Continuous Integration
-* Backend technologies for full-stack application development
+## 🎯 Career Direction
 
-📫 Connect With Me
+**Cloud Engineer → Cloud Architect**
 
-* LinkedIn: [www.linkedin.com/in/kelvin-maina-789086154](http://www.linkedin.com/in/kelvin-maina-789086154)
-* Email: [kelvostudy@gmail.com](mailto:kelvostudy@gmail.com)
+I'm building a practical foundation in cloud platforms, systems administration, infrastructure automation, observability, and cloud security. I value continuous learning, clear documentation, and understanding how systems work beyond simply getting them to run.
+
+## 🎓 Education
+
+- **M.S. in Information Technology** — University of Massachusetts Lowell (in progress)
+- **B.S. equivalent in Business Information Technology** — Murang'a University of Technology
+
+## 🤝 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/kelvin-maina-789086154)
+- [Email](mailto:kelvostudy@gmail.com)
+- [Web Development Portfolio](https://personal-portfolio-taupe-chi-57.vercel.app/)
+
+---
+
+*Learn continuously. Build hands-on. Document everything.*
